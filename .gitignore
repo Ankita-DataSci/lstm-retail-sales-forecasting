@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.keras
+*.pkl
+*.h5
+data/Online_Retail.xlsx
+data/processed/
+results/
+.env
+.DS_Store
+.ipynb_checkpoints/
